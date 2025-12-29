@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="Project10.css">
+</head>
+<body>
+    <div id="container">
+        <div id="title">
+            <h2>Password Generator</h2>
+        </div>
+        <div id="inputgrp">
+              <input type="text" id="display" readonly/>
+        </div>
+        <div id="specifications">
+            <div id="pswdLength">
+                <label>Password Length</label>
+                <input type="range" id="Number"/>
+                <span id="LengthValue">8</span>
+            </div>
+            <div id="UpperCase">
+                <label>Include UpperCase</label>
+                <input type="checkbox" id="PswdUpper"/>
+            </div>
+            <div id="LowerCase">
+                <label>Include LowerCase</label>
+                <input type="checkbox" id="PswdLower"/>
+            </div>
+            <div id="Num">
+                <label>Include Numbers</label>
+                <input type="checkbox" id="PswdNumbers"/>
+            </div>
+            <div id="Symbols">
+                <label>Include Symbols</label>
+                <input type="checkbox" id="PswdSymbols"/>
+            </div>
+             
+        </div>
+
+        <button onclick="pswdGenerate()">Generate Password</button>
+
+        <div id="pswdStrength">
+            <div id="StrengthPercentage"></div>
+        </div>
+    </div>
+    <script src="ProjectScript10.js"></script>
+</body>
+</html>
